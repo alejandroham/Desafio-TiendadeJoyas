@@ -1,0 +1,3 @@
+{"fecha":"2025-11-24T00:38:54.066Z","metodo":"GET","ruta":"/joyas","ip":"::1","tiempo_respuesta_ms":117,"resultado":"OK"}
+{"fecha":"2025-11-24T00:39:40.391Z","metodo":"GET","ruta":"/joyas","ip":"::1","tiempo_respuesta_ms":67,"resultado":"OK"}
+{"fecha":"2025-11-24T00:40:56.281Z","metodo":"GET","ruta":"/joyas/filtros?order_by=stock_DESC","ip":"::1","tiempo_respuesta_ms":108,"resultado":"OK"}
